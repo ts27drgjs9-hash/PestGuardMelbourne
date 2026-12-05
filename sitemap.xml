@@ -1,15 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://pestguardmelbourne.com.au/</loc></url>
-  <url><loc>https://pestguardmelbourne.com.au/wasp-control.html</loc></url>
-  <url><loc>https://pestguardmelbourne.com.au/bee-control.html</loc></url>
-  <url><loc>https://pestguardmelbourne.com.au/wasp-bee-hornet-guide.html</loc></url>
-  <url><loc>https://pestguardmelbourne.com.au/possum-removal.html</loc></url>
-  <url><loc>https://pestguardmelbourne.com.au/bird-proofing.html</loc></url>
-  <url><loc>https://pestguardmelbourne.com.au/bed-bugs-cockroaches-fleas.html</loc></url>
-  <url><loc>https://pestguardmelbourne.com.au/protection-spray.html</loc></url>
-  <url><loc>https://pestguardmelbourne.com.au/termite-control.html</loc></url>
-  <url><loc>https://pestguardmelbourne.com.au/rodent-control.html</loc></url>
-  <url><loc>https://pestguardmelbourne.com.au/privacy.html</loc></url>
-  <url><loc>https://pestguardmelbourne.com.au/terms.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://pestguardmelbourne.com.au/</loc>
+    <image:image><image:loc>https://pestguardmelbourne.com.au/media/bee-wall-cavity-meter.jpg</image:loc><image:caption>Bee colony removed from a meter box wall cavity</image:caption></image:image>
+    <image:image><image:loc>https://pestguardmelbourne.com.au/media/possum-one-way-door-roof.jpg</image:loc><image:caption>Metal-clad one-way possum door at a roof junction</image:caption></image:image>
+    <image:image><image:loc>https://pestguardmelbourne.com.au/media/wasp-nest-roof-treatment.jpg</image:loc><image:caption>Wasp nest roof treatment by Pest Guard Melbourne</image:caption></image:image>
+  </url>
+  <url>
+    <loc>https://pestguardmelbourne.com.au/wasp-control.html</loc>
+    <image:image><image:loc>https://pestguardmelbourne.com.au/media/wasp-nest-roof-treatment.jpg</image:loc><image:caption>Wasp nest roof treatment by Pest Guard Melbourne</image:caption></image:image>
+    <image:image><image:loc>https://pestguardmelbourne.com.au/media/wasp-nest-garden-treatment.jpg</image:loc><image:caption>Wasp nest garden treatment by Pest Guard Melbourne</image:caption></image:image>
+  </url>
+  <url>
+    <loc>https://pestguardmelbourne.com.au/bee-control.html</loc>
+    <image:image><image:loc>https://pestguardmelbourne.com.au/media/bee-swarm-laundry.jpg</image:loc><image:caption>Honey bee swarm on a laundry area</image:caption></image:image>
+    <image:image><image:loc>https://pestguardmelbourne.com.au/media/bee-wall-cavity-meter.jpg</image:loc><image:caption>Bee colony removed from a meter box wall cavity</image:caption></image:image>
+    <video:video><video:thumbnail_loc>https://pestguardmelbourne.com.au/media/bee-wall-cavity-video-poster.jpg</video:thumbnail_loc><video:title>Bee wall cavity removal video</video:title><video:description>Video of a bee colony job in a wall cavity, by Pest Guard Melbourne.</video:description><video:content_loc>https://pestguardmelbourne.com.au/media/bee-wall-cavity-video.mp4</video:content_loc></video:video>
+  </url>
+  <url>
+    <loc>https://pestguardmelbourne.com.au/wasp-bee-hornet-guide.html</loc>
+  </url>
+  <url>
+    <loc>https://pestguardmelbourne.com.au/possum-removal.html</loc>
+    <image:image><image:loc>https://pestguardmelbourne.com.au/media/possum-one-way-door-roof.jpg</image:loc><image:caption>Metal-clad one-way possum door at a roof junction</image:caption></image:image>
+    <video:video><video:thumbnail_loc>https://pestguardmelbourne.com.au/media/possum-one-way-door-video-poster.jpg</video:thumbnail_loc><video:title>One-way possum door video</video:title><video:description>Close-up of a one-way possum door at a roof ledge, by Pest Guard Melbourne.</video:description><video:content_loc>https://pestguardmelbourne.com.au/media/possum-one-way-door-video.mp4</video:content_loc></video:video>
+  </url>
+  <url>
+    <loc>https://pestguardmelbourne.com.au/bird-proofing.html</loc>
+  </url>
+  <url>
+    <loc>https://pestguardmelbourne.com.au/bed-bugs-cockroaches-fleas.html</loc>
+  </url>
+  <url>
+    <loc>https://pestguardmelbourne.com.au/protection-spray.html</loc>
+  </url>
+  <url>
+    <loc>https://pestguardmelbourne.com.au/termite-control.html</loc>
+  </url>
+  <url>
+    <loc>https://pestguardmelbourne.com.au/rodent-control.html</loc>
+  </url>
+  <url>
+    <loc>https://pestguardmelbourne.com.au/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://pestguardmelbourne.com.au/terms.html</loc>
+  </url>
 </urlset>
