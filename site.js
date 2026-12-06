@@ -23,6 +23,8 @@
           headers: { 'Accept': 'application/json' }
         }).then(function (response) {
           if (!response.ok) { throw new Error('send failed'); }
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({ event: 'quote_form_submit' });
           form.reset();
           status.textContent = 'Thanks. We will reply with your written quote, usually within business hours.';
         }).catch(function () {
@@ -39,6 +41,8 @@
       });
       var subject = encodeURIComponent('Quote request from website');
       var body = encodeURIComponent(lines.join('\n'));
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'quote_form_submit' });
       status.textContent = 'Your email app should open with your enquiry. If it does not, email ' + EMAIL + ' or call ' + PHONE + '.';
       window.location.href = 'mailto:' + EMAIL + '?subject=' + subject + '&body=' + body;
     });
